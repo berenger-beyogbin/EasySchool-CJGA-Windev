@@ -1,0 +1,2 @@
+//MO082-083.TXT ANA00082 TO ANA00083
+VersementFrais	IDVersementFrais	NNR	IDVersementCant	ATTENTION : la clé IDVersementCant a pour nouveau nom IDVersementFrais

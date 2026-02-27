@@ -1,0 +1,4 @@
+//MO019-020.TXT ANA00019 TO ANA00020
+Etablissement_Ecole		TAR	1282	nouvelle taille enregistrement : 1282
+Etablissement_Ecole	CodeEtab	RUB+		CodeEtab est une nouvelle rubrique
+Etablissement_Ecole	TypeEtab	RUB+		TypeEtab est une nouvelle rubrique

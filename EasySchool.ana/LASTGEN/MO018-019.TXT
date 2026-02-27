@@ -1,0 +1,3 @@
+//MO018-019.TXT ANA00018 TO ANA00019
+Etablissement_Ecole		TAR	1219	nouvelle taille enregistrement : 1219
+Etablissement_Ecole	Slogan	RUB+		Slogan est une nouvelle rubrique

@@ -1,0 +1,3 @@
+//MO068-069.TXT ANA00068 TO ANA00069
+TDistinction		TAR	79	nouvelle taille enregistrement : 79
+TDistinction	CodeDistinction	CNW	Chaîne$Entier sur 8 octets	la rubrique CodeDistinction a pour nouveau type Chaîne

@@ -1,0 +1,3 @@
+//MO053-054.TXT ANA00053 TO ANA00054
+TMouvement		TAR	1147	nouvelle taille enregistrement : 1147
+TMouvement	IDAnneeScolaire	RUB+		IDAnneeScolaire est une nouvelle clé

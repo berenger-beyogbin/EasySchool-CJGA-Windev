@@ -1,0 +1,6 @@
+//MO067-068.TXT ANA00067 TO ANA00068
+TEnseignant		TAR	210	nouvelle taille enregistrement : 210
+TEnseignant	Mat_Enseignant	RUB-		la rubrique Mat_Enseignant est supprimée
+TEmploi		NNF*	TPoste	nouveau nom TEmploi
+TDiplome		NFI		nouveau fichier
+TEmploi		FRN		

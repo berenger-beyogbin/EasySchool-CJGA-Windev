@@ -1,0 +1,6 @@
+//MO045-046.TXT ANA00045 TO ANA00046
+VersementCant		NFI		nouveau fichier
+Penalite		NFI		nouveau fichier
+Restitution		NFI		nouveau fichier
+FaisFixe		NFI		nouveau fichier
+Connexion à '127.0.0.1'		CNX+		

@@ -1,0 +1,3 @@
+//MO089-090.TXT ANA00089 TO ANA00090
+MontantCant		NFI		nouveau fichier
+MontantCant		FRN		

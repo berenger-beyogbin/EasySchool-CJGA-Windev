@@ -1,0 +1,4 @@
+//MO040-041.TXT ANA00040 TO ANA00041
+Eleve		TAR	609	nouvelle taille enregistrement : 609
+Eleve	Redoublant	RUB+		Redoublant est une nouvelle rubrique
+Eleve	AnteMedic	RUB+		AnteMedic est une nouvelle rubrique

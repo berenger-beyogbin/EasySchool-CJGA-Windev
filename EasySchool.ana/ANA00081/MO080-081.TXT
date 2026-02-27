@@ -1,0 +1,4 @@
+//MO080-081.TXT ANA00080 TO ANA00081
+VersementTransport		TAR	192	nouvelle taille enregistrement : 192
+VersementTransport	IDTModePaiement	RUB+		IDTModePaiement est une nouvelle clé
+VersementTransport	OperateurPay	RUB+		OperateurPay est une nouvelle rubrique

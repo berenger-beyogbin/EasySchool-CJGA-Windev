@@ -1,0 +1,2 @@
+//MO035-036.TXT ANA00035 TO ANA00036
+Frais_Scolarite	Annee_Niveau_Statut	CLEU*		la rubrique Annee_Niveau_Statut est maintenant une clé

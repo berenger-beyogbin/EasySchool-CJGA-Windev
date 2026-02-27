@@ -1,0 +1,4 @@
+//MO012-013.TXT ANA00012 TO ANA00013
+Eleve		TAR	507	nouvelle taille enregistrement : 507
+Eleve	LV2	RUB+		LV2 est une nouvelle rubrique
+Eleve	Boursier	RUB+		Boursier est une nouvelle rubrique

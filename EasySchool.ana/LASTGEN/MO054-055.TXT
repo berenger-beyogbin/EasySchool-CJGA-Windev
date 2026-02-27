@@ -1,0 +1,3 @@
+//MO054-055.TXT ANA00054 TO ANA00055
+VersementCant		TAR	158	nouvelle taille enregistrement : 158
+VersementCant	IDTClasse	RUB+		IDTClasse est une nouvelle clé

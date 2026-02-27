@@ -1,0 +1,5 @@
+//MO092-093.TXT ANA00092 TO ANA00093
+TypeSortie		NFI		nouveau fichier
+SortieFin		NFI		nouveau fichier
+Compte		NFI		nouveau fichier
+Sortie Fin		GRP+		

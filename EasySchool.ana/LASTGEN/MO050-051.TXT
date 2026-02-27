@@ -1,0 +1,5 @@
+//MO050-051.TXT ANA00050 TO ANA00051
+TRubrique		NFI		nouveau fichier
+TDocument		NFI		nouveau fichier
+TMouvement		NFI		nouveau fichier
+Bibliothèque		GRP+		

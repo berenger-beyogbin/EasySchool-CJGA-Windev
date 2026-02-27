@@ -1,0 +1,4 @@
+//MO034-035.TXT ANA00034 TO ANA00035
+Frais_Scolarite		TAR	103	nouvelle taille enregistrement : 103
+Frais_Scolarite	Statut	CNW	Chaîne$Entier non signé sur 1 octet	la rubrique Statut a pour nouveau type Chaîne
+Frais_Scolarite	Annee_Niveau_Statut	TAI+	5	la rubrique Annee_Niveau_Statut a comme nouvelle taille 26 au lieu de 21

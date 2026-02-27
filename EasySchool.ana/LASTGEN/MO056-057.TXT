@@ -1,0 +1,7 @@
+//MO056-057.TXT ANA00056 TO ANA00057
+VersementCant		TAR	162	nouvelle taille enregistrement : 162
+VersementCant	IDAnneeScolaire	NNR	IDTAnneeScolaire	ATTENTION : la clé IDTAnneeScolaire a pour nouveau nom IDAnneeScolaire
+VersementCant	IDAnneeScolaire	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique IDAnneeScolaire a pour nouveau type Entier sur 8 octets
+VersementTransport		TAR	151	nouvelle taille enregistrement : 151
+VersementTransport	IDAnneeScolaire	RUB+		IDAnneeScolaire est une nouvelle clé
+VersementTransport	IDTAnneeScolaire	RUB-		la rubrique IDTAnneeScolaire est supprimée

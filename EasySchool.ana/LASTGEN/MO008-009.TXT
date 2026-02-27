@@ -1,0 +1,7 @@
+//MO008-009.TXT ANA00008 TO ANA00009
+Etablissement_Ecole		TAR	715	nouvelle taille enregistrement : 715
+Etablissement_Ecole	Dren	RUB+		Dren est une nouvelle rubrique
+Etablissement_Ecole	IEP	RUB+		IEP est une nouvelle rubrique
+Etablissement_Ecole	Statut	RUB+		Statut est une nouvelle rubrique
+DREN		FIC-	DREN	Fichier supprimé DREN
+IEPP		FIC-	IEPP	Fichier supprimé IEPP

@@ -1,0 +1,4 @@
+//MO033-034.TXT ANA00033 TO ANA00034
+Frais_Scolarite		TAR	94	nouvelle taille enregistrement : 94
+Frais_Scolarite	Statut	RUB+		Statut est une nouvelle rubrique
+Frais_Scolarite	Annee_Niveau_Statut	RUB+		Annee_Niveau_Statut est une nouvelle rubrique

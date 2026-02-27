@@ -1,0 +1,51 @@
+//MO076-077.TXT ANA00076 TO ANA00077
+TEnseignant		TAR	221	nouvelle taille enregistrement : 221
+TEnseignant	Mat_Enseignant	RUB+		Mat_Enseignant est une nouvelle clé
+TNotes		TAR	1623	nouvelle taille enregistrement : 1623
+TNotes	Sigle	CLEN*		la rubrique Sigle est maintenant une clé
+TNotes	Matricule	RUB+		Matricule est une nouvelle clé
+TNotes	MatriculeNationale	RUB+		MatriculeNationale est une nouvelle clé
+TNotes	Note	RUB+		Note est une nouvelle rubrique
+TNotes	CoeffNote	RUB+		CoeffNote est une nouvelle rubrique
+TNotes	NoteCofficienté	RUB+		NoteCofficienté est une nouvelle rubrique
+TNotes	Nom_Eleve	RUB+		Nom_Eleve est une nouvelle rubrique
+TNotes	classe_Elève	RUB+		classe_Elève est une nouvelle clé
+TNotes	Trimestre	RUB+		Trimestre est une nouvelle clé
+TNotes	annéeScolaire	RUB+		annéeScolaire est une nouvelle clé
+TNotes	saisie_le	RUB+		saisie_le est une nouvelle clé
+TNotes	saisiepar	RUB+		saisiepar est une nouvelle rubrique
+TNotes	DateModif	RUB+		DateModif est une nouvelle rubrique
+TNotes	ModifierPar	RUB+		ModifierPar est une nouvelle rubrique
+TNotes	Modifier	RUB+		Modifier est une nouvelle rubrique
+TNotes	Notation	RUB+		Notation est une nouvelle rubrique
+TNotes	Matière	RUB+		Matière est une nouvelle clé
+TNotes	sur_Combien	RUB+		sur_Combien est une nouvelle rubrique
+TNotes	CoefNoteOrg	RUB+		CoefNoteOrg est une nouvelle rubrique
+TNotes	ModifieProf	RUB+		ModifieProf est une nouvelle rubrique
+TNotes	coefficient	RUB-		la rubrique coefficient est supprimée
+absence		TAR	349	nouvelle taille enregistrement : 349
+absence		JNL+		fichier journalé
+absence	classe_Elève	NNR	classe_Abs	ATTENTION : la clé classe_Abs a pour nouveau nom classe_Elève
+absence	classe_Elève	CLEN*		la rubrique classe_Elève est maintenant une clé
+absence	heure_Abs	RUB+		heure_Abs est une nouvelle rubrique
+absence	heureJustifié	RUB+		heureJustifié est une nouvelle rubrique
+absence	Trimestre	RUB+		Trimestre est une nouvelle clé
+absence	annéeScolaire	RUB+		annéeScolaire est une nouvelle clé
+absence	Date	RUB-		la rubrique Date est supprimée
+absence	heure	RUB-		la rubrique heure est supprimée
+absence	Matière	RUB-		la rubrique Matière est supprimée
+TControle		TAR	152	nouvelle taille enregistrement : 152
+TControle	coefficient	CNW	Entier sur 4 octets$Chaîne	la rubrique coefficient a pour nouveau type Entier sur 4 octets
+TControle	Sigle	CLEU*		la rubrique Sigle est maintenant une clé
+TControle	sur_Combien	RUB+		sur_Combien est une nouvelle rubrique
+TControle	Notation	RUB+		Notation est une nouvelle rubrique
+Detailabsence		NFI		nouveau fichier
+Documents		NFI		nouveau fichier
+Rubriques		NFI		nouveau fichier
+Pret		NFI		nouveau fichier
+Detailabsence		FRN		
+Documents		FRN		
+Rubriques		FRN		
+Pret		FRN		
+Detailabsence	Date	RRN		
+Rubriques	Libelle	RRN		

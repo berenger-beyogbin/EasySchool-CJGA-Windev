@@ -1,0 +1,2 @@
+//MO025-026.TXT ANA00025 TO ANA00026
+TNiveau	Libelle	CLEN*		la rubrique Libelle est maintenant une clé

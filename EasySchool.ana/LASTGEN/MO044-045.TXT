@@ -1,0 +1,3 @@
+//MO044-045.TXT ANA00044 TO ANA00045
+TClasse		TAR	122	nouvelle taille enregistrement : 122
+TClasse	IDEtablissement_Ecole	RUB+		IDEtablissement_Ecole est une nouvelle clé

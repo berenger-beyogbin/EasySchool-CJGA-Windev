@@ -1,0 +1,9 @@
+//MO013-014.TXT ANA00013 TO ANA00014
+absence		NFI		nouveau fichier
+Utilisateurs		NFI		nouveau fichier
+TControle		NFI		nouveau fichier
+TnumtypeControle		NFI		nouveau fichier
+MaConnexion1		CNX		
+		GRP-	Pédagogie	Le groupe Pédagogie a été supprimé.
+AnneeScolaire		FRN		
+TControle		FRN		

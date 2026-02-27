@@ -1,0 +1,5 @@
+//MO061-062.TXT ANA00061 TO ANA00062
+VersementCant		TAR	170	nouvelle taille enregistrement : 170
+VersementCant	IDEtablissement_Ecole	RUB+		IDEtablissement_Ecole est une nouvelle clé
+VersementTransport		TAR	167	nouvelle taille enregistrement : 167
+VersementTransport	IDEtablissement_Ecole	RUB+		IDEtablissement_Ecole est une nouvelle clé

@@ -1,0 +1,3 @@
+//MO039-040.TXT ANA00039 TO ANA00040
+TReligion		NFI		nouveau fichier
+TNationnalite		NFI		nouveau fichier

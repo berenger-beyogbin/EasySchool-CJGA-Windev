@@ -1,0 +1,3 @@
+//MO041-042.TXT ANA00041 TO ANA00042
+Eleve		TAR	611	nouvelle taille enregistrement : 611
+Eleve	Affecte	RUB+		Affecte est une nouvelle rubrique

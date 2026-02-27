@@ -1,0 +1,3 @@
+//MO037-038.TXT ANA00037 TO ANA00038
+Frais_Scolarite		TAR	121	nouvelle taille enregistrement : 121
+Frais_Scolarite	FraisInscription	RUB+		FraisInscription est une nouvelle rubrique

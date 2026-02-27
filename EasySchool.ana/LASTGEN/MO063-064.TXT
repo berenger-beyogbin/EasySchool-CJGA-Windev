@@ -1,0 +1,3 @@
+//MO063-064.TXT ANA00063 TO ANA00064
+Autres_Frais		TAR	113	nouvelle taille enregistrement : 113
+Autres_Frais	CodeFrais	RUB+		CodeFrais est une nouvelle rubrique

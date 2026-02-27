@@ -1,0 +1,3 @@
+//MO065-066.TXT ANA00065 TO ANA00066
+TPlageMoyenne	ValeurMin	CNW	Réel sur 4 octets$Entier sur 4 octets	la rubrique ValeurMin a pour nouveau type Réel sur 4 octets
+TPlageMoyenne	ValeurMax	CNW	Réel sur 4 octets$Entier sur 4 octets	la rubrique ValeurMax a pour nouveau type Réel sur 4 octets

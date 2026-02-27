@@ -1,0 +1,4 @@
+//MO042-043.TXT ANA00042 TO ANA00043
+TNiveau		TAR	92	nouvelle taille enregistrement : 92
+TNiveau	IDEtablissement_Ecole	RUB+		IDEtablissement_Ecole est une nouvelle clé
+TNiveau	IDAnneeScolaire	RUB+		IDAnneeScolaire est une nouvelle clé

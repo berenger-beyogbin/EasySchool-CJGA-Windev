@@ -1,0 +1,4 @@
+//MO079-080.TXT ANA00079 TO ANA00080
+VersementCant		TAR	195	nouvelle taille enregistrement : 195
+VersementCant	IDTModePaiement	RUB+		IDTModePaiement est une nouvelle clé
+VersementCant	OperateurPay	RUB+		OperateurPay est une nouvelle rubrique

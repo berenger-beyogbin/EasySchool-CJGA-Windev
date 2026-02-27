@@ -1,0 +1,3 @@
+//MO057-058.TXT ANA00057 TO ANA00058
+VersementTransport		TAR	159	nouvelle taille enregistrement : 159
+VersementTransport	IDTClasse	RUB+		IDTClasse est une nouvelle clé

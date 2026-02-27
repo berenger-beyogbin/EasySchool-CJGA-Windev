@@ -1,0 +1,8 @@
+//MO085-086.TXT ANA00085 TO ANA00086
+Autres_Frais		TAR	79	nouvelle taille enregistrement : 79
+Autres_Frais	IDAnneeScolaire	RUB-		la rubrique IDAnneeScolaire est supprimée
+Autres_Frais	IDEtablissement_Ecole	RUB-		la rubrique IDEtablissement_Ecole est supprimée
+Autres_Frais	MontantFrais	RUB-		la rubrique MontantFrais est supprimée
+Autres_Frais	IDT_Niveau	RUB-		la rubrique IDT_Niveau est supprimée
+MontantAutresFrais		NFI		nouveau fichier
+Restitution		FIC-	Restitution	Fichier supprimé Restitution

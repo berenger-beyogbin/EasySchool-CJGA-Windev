@@ -1,0 +1,5 @@
+//MO055-056.TXT ANA00055 TO ANA00056
+FaisFixe		FCNX+	Connexion à '127.0.0.1'	
+VersementTransport		NFI		nouveau fichier
+Transport		GRP+		
+VersementTransport		FRN		

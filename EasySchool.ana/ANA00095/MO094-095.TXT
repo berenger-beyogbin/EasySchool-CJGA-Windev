@@ -1,0 +1,3 @@
+//MO094-095.TXT ANA00094 TO ANA00095
+TFamille		NFI		nouveau fichier
+TFamille		FRN		

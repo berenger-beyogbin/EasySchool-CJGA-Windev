@@ -1,0 +1,16 @@
+//MO000-001.TXT ANA00000 TO ANA00001
+AnneeScolaire		NFI		nouveau fichier
+Etablissement_Ecole		NFI		nouveau fichier
+DREN		NFI		nouveau fichier
+IEPP		NFI		nouveau fichier
+Niveau_Classe		NFI		nouveau fichier
+Frais_Scolarite		NFI		nouveau fichier
+Frais_Cantine		NFI		nouveau fichier
+Frais_Transport		NFI		nouveau fichier
+Autres_Frais		NFI		nouveau fichier
+Eleve		NFI		nouveau fichier
+Famille		NFI		nouveau fichier
+MaConnexion1		CNX+		
+Connexion à '127.0.0.1:4900'		CNX+		
+Administration		GRP+		
+Famille		FRN		

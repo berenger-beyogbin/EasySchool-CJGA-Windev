@@ -1,0 +1,10 @@
+//MO091-092.TXT ANA00091 TO ANA00092
+TArticle		NFI		nouveau fichier
+StockEnt		NFI		nouveau fichier
+StockCour		NFI		nouveau fichier
+StockSortie		NFI		nouveau fichier
+KIOSQUE		GRP+		
+TArticle		FRN		
+StockEnt		FRN		
+StockCour		FRN		
+StockSortie		FRN		
